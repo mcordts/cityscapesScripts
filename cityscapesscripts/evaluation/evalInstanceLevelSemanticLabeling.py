@@ -482,7 +482,7 @@ def evaluateMatches(matches, args):
                     y_score = np.append(y_score,curScore)
 
                 # compute the average precision
-                if haveGt and havePred:
+                if haveGt and havePred and len(y_score) > 0:
                     # compute precision recall curve first
 
                     # sorting and cumsum
