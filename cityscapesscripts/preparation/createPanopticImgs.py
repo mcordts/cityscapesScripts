@@ -116,7 +116,11 @@ def convert2panoptic(cityscapesPath=None, outputFolder=None, useTrainId=False, s
                     isCrowd = 0
 
                 mask = originalFormat == segmentId
-                color = [segmentId % 256, segmentId // 256, segmentId // 256 // 256]
+                color = [
+                    segmentId % 256,
+                    (segmentId // 256) % 256,
+                    segmentId // 256 // 256,
+                ]
                 pan_format[mask] = color
 
                 area = np.sum(mask) # segment area computation
