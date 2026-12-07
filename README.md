@@ -93,6 +93,12 @@ Note that all files have a small documentation at the top. Most important files
  - `setup.py`: run `CYTHONIZE_EVAL= python setup.py build_ext --inplace` to enable cython plugin for faster evaluation. Only tested for Ubuntu.
 
 
+Explore the semantic labels and the built-in ID mapping examples:
+
+Run it now, within your browser:
+
+[![Run now](https://env.now/badges/run-now.svg)](https://env.now/bash+python/gh/mcordts/cityscapesScripts?entrypoint=cityscapesscripts/helpers/labels.py)
+
 ## Evaluation
 
 Once you want to test your method on the test set, please run your approach on the provided test images and submit your results:
